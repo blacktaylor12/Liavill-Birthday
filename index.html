@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Liavill ✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cinzel:wght@400;500;600&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
+   <link rel="icon" href="logo.svg">
+</head>
+<body>
+
+  <!-- ════════════════════════════════
+       CINEMATIC INTRO OVERLAY
+  ════════════════════════════════ -->
+  <div id="intro-overlay">
+    <!-- Starfield canvas -->
+    <canvas id="intro-canvas"></canvas>
+
+    <!-- Shooting star element -->
+    <div id="shooting-star"></div>
+
+    <!-- Explosion glow -->
+    <div id="star-explosion"></div>
+
+    <!-- Intro text -->
+    <div id="intro-text">
+      <span class="intro-line-1">Happy Birthday</span>
+      <span class="intro-line-2">Liavill</span>
+      <span class="intro-sparkle">✨</span>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════
+       CURSOR PARTICLE TRAIL
+  ════════════════════════════════ -->
+  <canvas id="cursor-canvas"></canvas>
+
+  <!-- ════════════════════════════════
+       GLOBAL STAR BACKGROUND
+  ════════════════════════════════ -->
+  <canvas id="star-canvas"></canvas>
+
+  <!-- ════════════════════════════════
+       MAIN WEBSITE CONTENT
+  ════════════════════════════════ -->
+  <main id="main-content">
+
+    <!-- ── SECTION 1: HERO ── -->
+    <section id="hero">
+      <div class="hero-inner">
+        <!-- Floating particles around image -->
+        <div class="hero-particles" id="hero-particles"></div>
+
+        <p class="hero-label reveal-up">Happy Birthday</p>
+        <h1 class="hero-title reveal-up">Ophelia</h1>
+
+        <!-- Floating portrait -->
+        <div class="portrait-wrapper reveal-scale">
+          <div class="portrait-glow-ring"></div>
+          <div class="portrait-glow-ring ring-2"></div>
+          <div class="portrait-container">
+            <img
+              src="profile.jpeg"
+              alt="Ophelia"
+              class="portrait-img"
+              onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'400\'%3E%3Crect fill=\'%23ffb89a\' width=\'400\' height=\'400\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'80\' text-anchor=\'middle\' dy=\'.35em\'%3E🌸%3C/text%3E%3C/svg%3E'"
+            />
+          </div>
+        </div>
+
+        <div class="hero-name-block reveal-up">
+          <h2 class="hero-name">Ophelia</h2>
+          <p class="hero-nickname">" Liavill "</p>
+        </div>
+
+        <div class="hero-scroll-hint reveal-up">
+          <span>scroll to explore</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: BIRTHDAY MESSAGE ── -->
+    <section id="message">
+      <div class="section-inner">
+        <div class="section-tag reveal-up">A Message for You</div>
+
+        <div class="message-block">
+          <p class="msg-line reveal-up delay-1">
+            There are people who enter your life quietly —
+          </p>
+          <p class="msg-line reveal-up delay-2">
+            and somehow, without trying, they rearrange everything.
+          </p>
+          <p class="msg-line reveal-up delay-3">
+            They bring warmth just by being present.
+          </p>
+          <p class="msg-line reveal-up delay-4">
+            They make the ordinary feel like it matters.
+          </p>
+
+          <div class="msg-divider reveal-up"></div>
+
+          <p class="msg-line reveal-up delay-1">
+            You are that kind of person, Ophelia.
+          </p>
+          <p class="msg-line reveal-up delay-2">
+            The kind that makes the world softer, kinder —
+          </p>
+          <p class="msg-line reveal-up delay-3">
+            simply by choosing to be in it the way you do.
+          </p>
+
+          <div class="msg-divider reveal-up"></div>
+
+          <p class="msg-line reveal-up delay-1">
+            You carry a rare kind of light —
+          </p>
+          <p class="msg-line reveal-up delay-2">
+            not the loud, blinding kind,
+          </p>
+          <p class="msg-line reveal-up delay-3">
+            but the quiet, steady glow that makes people feel seen.
+          </p>
+          <p class="msg-line reveal-up delay-4">
+            And that is something not everyone knows how to give.
+          </p>
+
+          <div class="msg-divider reveal-up"></div>
+
+          <p class="msg-line msg-line--bold reveal-up delay-1">
+            Today the universe celebrates you.
+          </p>
+          <p class="msg-line msg-line--bold reveal-up delay-2">
+            And so do I.
+          </p>
+
+          <p class="msg-signature reveal-up delay-3">
+            — Happy Birthday, Liavill 🌙
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: MEMORY GALLERY ── -->
+    <section id="gallery">
+      <div class="section-inner">
+        <div class="section-tag reveal-up">Memories</div>
+        <h2 class="section-title reveal-up">Moments That Glow</h2>
+
+        <div class="gallery-grid">
+          <!-- Gallery items - placeholders -->
+          <div class="gallery-item reveal-up delay-1" data-index="0">
+            <img src="pic1.jpeg" alt="Memory 1" loading="lazy"/>
+            <div class="gallery-overlay"><span>✨</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-2" data-index="1">
+            <img src="pic2.jpeg" alt="Memory 2" loading="lazy"/>
+            <div class="gallery-overlay"><span>🌸</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-3" data-index="2">
+            <img src="pic3.jpeg" alt="Memory 3" loading="lazy"/>
+            <div class="gallery-overlay"><span>🌙</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-1" data-index="3">
+            <img src="pic5.jpg" alt="Memory 4" loading="lazy"/>
+            <div class="gallery-overlay"><span>🌼</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-2" data-index="4">
+            <img src="pic6.jpg" alt="Memory 5" loading="lazy"/>
+            <div class="gallery-overlay"><span>💛</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-3" data-index="5">
+            <img src="ll.jpeg" alt="Memory 6" loading="lazy"/>
+            <div class="gallery-overlay"><span>✨</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: QUOTES ── -->
+    <section id="quotes">
+      <div class="section-inner">
+        <div class="section-tag reveal-up">For You</div>
+        <h2 class="section-title reveal-up">Words That Were Made for You</h2>
+
+        <div class="quotes-grid">
+          <div class="quote-card reveal-up delay-1">
+            <div class="quote-icon">🌙</div>
+            <p class="quote-text">"Your presence brings peace to every room you enter."</p>
+          </div>
+          <div class="quote-card reveal-up delay-2">
+            <div class="quote-icon">✨</div>
+            <p class="quote-text">"The world is undeniably better because you are in it."</p>
+          </div>
+          <div class="quote-card reveal-up delay-3">
+            <div class="quote-icon">🌸</div>
+            <p class="quote-text">"You are rare — and deeply, genuinely valued."</p>
+          </div>
+          <div class="quote-card reveal-up delay-2">
+            <div class="quote-icon">💛</div>
+            <p class="quote-text">"You deserve every beautiful thing life has to offer."</p>
+          </div>
+          <div class="quote-card reveal-up delay-1">
+            <div class="quote-icon">🌟</div>
+            <p class="quote-text">"May every door that matters open just for you."</p>
+          </div>
+          <div class="quote-card quote-card--featured reveal-up delay-3">
+            <div class="quote-icon">🎂</div>
+            <p class="quote-text">"Happy Birthday, Liavill."</p>
+            <p class="quote-sub">This day was made for you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FINALE ── -->
+    <section id="finale">
+      <canvas id="finale-canvas"></canvas>
+      <div class="finale-inner">
+        <p class="finale-sub reveal-up">With all the warmth in the universe,</p>
+        <h2 class="finale-title reveal-up">Happy Birthday</h2>
+        <h1 class="finale-name reveal-up">Liavill</h1>
+        <p class="finale-wish reveal-up">
+          May your life always be<br/>
+          <em>soft, kind, and beautiful.</em>
+        </p>
+        <div class="finale-stars reveal-up">✦ ✦ ✦</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── MODAL ── -->
+  <div id="modal" class="modal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">✕</button>
+      <img id="modal-img" src="" alt="Memory" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
